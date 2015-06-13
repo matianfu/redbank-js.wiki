@@ -1,8 +1,10 @@
-Now, Red Bank does reference counting in an highly abstract way.
+Now, Red Bank does reference counting in a highly abstract way.
 
-All objects, including Javascript Objects and non-Javascript Objects, are all reference-counted.
+All objects, including both Javascript Objects and non-Javascript Objects, are all reference-counted.
 
 ``` javascript
+
+var property = {
     type : 'property',
     OUT : {
       child : child,
@@ -14,4 +16,7 @@ All objects, including Javascript Objects and non-Javascript Objects, are all re
       count : 0,
       referrer : []
     },
+    ...
+    ...
+}
 ```
