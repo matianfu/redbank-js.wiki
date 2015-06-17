@@ -1,6 +1,10 @@
 Welcome to the Redbank-js wiki!
 
+# What is it?
+
 Redbank is a Javascript Engine targeting microcontroller (MCU) applications.
+
+# The Structure
 
 Redbank is split into two parts: Redbank-JS and Redbank-C.
 
@@ -20,7 +24,14 @@ The Redbank-C is something simpler. It does NOT have a compiler module. Only the
 
 For the application developer, they should not touch the source code of Redbank C. They are supposed to use the Redbank JS with the target board with Redbank C preloaded. Up to now, we do NOT have a clear imagination or roadmap for integrated development environment, yet.
 
+# Key Design
 
-Key Design
+There are already a bunch of Javascript Engines for embedded application or embedded system, such as Duktape, MuJS, V7, Tessel, and Espruino. Most of them have been investigated to some extent. Duktape is probably the mature one among them. It has been tested on some decent hardware. The result shows that is memory hungry and painfully slow.
+
+They are probably the good choices for embedding a scripting engine into desktop or embedded applications, but still not 'thin and lean' enough to be fit into a MCU.
+
+Redbank ....
+
+
 
 
