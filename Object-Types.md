@@ -15,6 +15,20 @@ They have these common fields:
 
 There are following types:
 
+## addr
+
+addr is the address used for fetch, store, and assign instructions. For example, pushing an `addr` object onto stack first, which contains information where the target slot are referenced, say, local 0 or lexical 2, then issuing an `fetch` instruction, the vm should fetch the object from the referenced slot and put it onto stack (TOS).
+
+addr object has two fields:
+
+1. addrType
+
+From where the target is addressed. The valid value includes LOCAL, PARAM, LEXICAL, OBJECT (GLOBAL).
+
+2. value
+
+if addrType is Local, Param, or Lexical, the value is an integer index; if addrType is Property, the value is a string.
+
 1. Link
 
 isJSObject : no
